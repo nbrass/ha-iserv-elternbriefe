@@ -1,6 +1,10 @@
 {
   "domain": "iserv_elternbriefe",
   "name": "IServ Elternbriefe",
+  "categories": [
+    "messaging_notifications.email_sms_calls",
+    "productivity_information.calendars_todos"
+  ],
   "codeowners": ["@nbrass"],
   "config_flow": true,
   "dependencies": [],

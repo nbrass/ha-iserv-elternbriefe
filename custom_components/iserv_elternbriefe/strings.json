@@ -10,7 +10,7 @@
           "password": "Password"
         },
         "data_description": {
-          "url": "Address of the school's IServ, e.g. https://schule.de",
+          "url": "Address of the school's IServ as shown in the browser; the domain alone is enough",
           "username": "Account name as used to sign in to IServ (usually firstname.lastname)"
         }
       },

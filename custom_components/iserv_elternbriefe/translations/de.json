@@ -10,7 +10,7 @@
           "password": "Passwort"
         },
         "data_description": {
-          "url": "Adresse des Schul-IServ, z. B. https://schule.de",
+          "url": "Adresse des Schul-IServ wie im Browser; die Domain allein genügt",
           "username": "Kontoname wie bei der Anmeldung in IServ (meist vorname.nachname)"
         }
       },
