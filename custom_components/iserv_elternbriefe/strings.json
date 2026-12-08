@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "IServ account",
+        "description": "Sign in with the parent account of the school's IServ. One entry per school or account; all children of the account are added automatically.",
+        "data": {
+          "url": "IServ address",
+          "username": "User name",
+          "password": "Password"
+        },
+        "data_description": {
+          "url": "Address of the school's IServ, e.g. https://schule.de",
+          "username": "Account name as used to sign in to IServ (usually firstname.lastname)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "IServ refused the password of {username} at {host}. Enter the current password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "User name or password is wrong.",
+      "cannot_connect": "The IServ server could not be reached.",
+      "two_factor": "The account uses two-factor authentication, which is not supported.",
+      "no_parent_letters": "Signed in, but the parent letter module was not found. Is this a parent account?",
+      "invalid_url": "The address is not valid.",
+      "unknown": "Unexpected error, see the log."
+    },
+    "abort": {
+      "already_configured": "This account is already set up.",
+      "reauth_successful": "Signed in again."
+    }
+  },
+  "entity": {
+    "calendar": {
+      "deadlines": {
+        "name": "Response deadlines"
+      }
+    },
+    "sensor": {
+      "newest_letter": {
+        "name": "Newest letter"
+      },
+      "unread_letters": {
+        "name": "Unread letters"
+      },
+      "open_responses": {
+        "name": "Open responses"
+      },
+      "next_deadline": {
+        "name": "Next deadline"
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "IServ refused the sign-in."
+    },
+    "update_failed": {
+      "message": "Reading the parent letters failed: {error}"
+    }
+  }
+}

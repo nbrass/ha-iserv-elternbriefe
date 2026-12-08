@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.coverage
+.venv/
+.ruff_cache/
+# HAR recordings contain session cookies and letter content – never commit
+*.har
+# Local working notes (German), not part of the published integration
+CLAUDE.md

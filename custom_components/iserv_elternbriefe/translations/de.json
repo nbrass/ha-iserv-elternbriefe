@@ -1,0 +1,67 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "IServ-Konto",
+        "description": "Mit dem Elternkonto des Schul-IServ anmelden. Ein Eintrag pro Schule bzw. Konto; alle Kinder des Kontos werden automatisch angelegt.",
+        "data": {
+          "url": "IServ-Adresse",
+          "username": "Benutzername",
+          "password": "Passwort"
+        },
+        "data_description": {
+          "url": "Adresse des Schul-IServ, z. B. https://schule.de",
+          "username": "Kontoname wie bei der Anmeldung in IServ (meist vorname.nachname)"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Erneut anmelden",
+        "description": "IServ hat das Passwort von {username} bei {host} abgelehnt. Bitte das aktuelle Passwort eingeben.",
+        "data": {
+          "password": "Passwort"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Benutzername oder Passwort ist falsch.",
+      "cannot_connect": "Der IServ-Server ist nicht erreichbar.",
+      "two_factor": "Das Konto nutzt Zwei-Faktor-Anmeldung, das wird nicht unterstützt.",
+      "no_parent_letters": "Angemeldet, aber das Modul Elternbriefe wurde nicht gefunden. Ist es ein Elternkonto?",
+      "invalid_url": "Die Adresse ist ungültig.",
+      "unknown": "Unerwarteter Fehler, siehe Protokoll."
+    },
+    "abort": {
+      "already_configured": "Dieses Konto ist bereits eingerichtet.",
+      "reauth_successful": "Erneut angemeldet."
+    }
+  },
+  "entity": {
+    "calendar": {
+      "deadlines": {
+        "name": "Rückmeldungsfristen"
+      }
+    },
+    "sensor": {
+      "newest_letter": {
+        "name": "Neuester Brief"
+      },
+      "unread_letters": {
+        "name": "Ungelesene Briefe"
+      },
+      "open_responses": {
+        "name": "Offene Rückmeldungen"
+      },
+      "next_deadline": {
+        "name": "Nächste Frist"
+      }
+    }
+  },
+  "exceptions": {
+    "invalid_auth": {
+      "message": "IServ hat die Anmeldung abgelehnt."
+    },
+    "update_failed": {
+      "message": "Abruf der Elternbriefe fehlgeschlagen: {error}"
+    }
+  }
+}

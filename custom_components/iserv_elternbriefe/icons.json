@@ -1,0 +1,13 @@
+{
+  "entity": {
+    "calendar": {
+      "deadlines": { "default": "mdi:calendar-check" }
+    },
+    "sensor": {
+      "newest_letter": { "default": "mdi:email-newsletter" },
+      "unread_letters": { "default": "mdi:email-alert" },
+      "open_responses": { "default": "mdi:reply-outline" },
+      "next_deadline": { "default": "mdi:calendar-clock" }
+    }
+  }
+}
