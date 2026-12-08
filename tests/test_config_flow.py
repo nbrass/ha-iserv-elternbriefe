@@ -114,3 +114,5 @@ async def test_reauth(
     assert result["type"] is FlowResultType.ABORT
     assert result["reason"] == "reauth_successful"
     assert mock_config_entry.data[CONF_PASSWORD] == "neu"
+    # The flow schedules a reload; let it finish before teardown
+    await hass.async_block_till_done()
