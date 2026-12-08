@@ -57,7 +57,7 @@ anhaenge:
 1. Marketplace (HACS) → Benutzerdefinierte Repositories → dieses Repository, Typ
    *Integration* → installieren → Home Assistant neu starten.
 2. *Einstellungen → Geräte & Dienste → Integration hinzufügen → IServ Elternbriefe*.
-3. IServ-Adresse (z. B. `https://schule.de`), Benutzername und Passwort des Elternkontos.
+3. IServ-Adresse (z. B. `https://schule.de`), Benutzername (bei Elternkonten die E-Mail-Adresse) und Passwort des Elternkontos.
 
 Zwei-Faktor-Anmeldung wird nicht unterstützt. Das Passwort speichert Home Assistant wie bei
 allen Integrationen in seinem internen Speicher.

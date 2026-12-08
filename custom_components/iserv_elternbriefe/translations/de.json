@@ -11,7 +11,7 @@
         },
         "data_description": {
           "url": "Adresse des Schul-IServ wie im Browser; die Domain allein genügt",
-          "username": "Kontoname wie bei der Anmeldung in IServ (meist vorname.nachname)"
+          "username": "Name wie bei der Anmeldung in IServ: bei Elternkonten die E-Mail-Adresse, sonst meist vorname.nachname"
         }
       },
       "reauth_confirm": {

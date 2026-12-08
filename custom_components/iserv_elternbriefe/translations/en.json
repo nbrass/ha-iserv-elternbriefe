@@ -11,7 +11,7 @@
         },
         "data_description": {
           "url": "Address of the school's IServ as shown in the browser; the domain alone is enough",
-          "username": "Account name as used to sign in to IServ (usually firstname.lastname)"
+          "username": "Name used to sign in to IServ: the e-mail address for parent accounts, otherwise usually firstname.lastname"
         }
       },
       "reauth_confirm": {
